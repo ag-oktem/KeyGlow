@@ -1,0 +1,13 @@
+# Build and release outputs
+build/
+release/
+
+# Binaries and compiled objects
+*.exe
+*.o
+*.obj
+*.res
+*.specs
+
+# Runtime configuration
+settings.ini
