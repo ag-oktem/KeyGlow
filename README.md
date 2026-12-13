@@ -53,3 +53,31 @@ Prebuilt portable binaries are available on the [Releases](https://github.com/ag
 **Build**
 ```bat
 build.bat
+```
+
+Output is written to `build\KeyGlow.exe` targeting the Windows XP SP3 subsystem (`5.01`) with only core Windows DLL imports (`kernel32`, `user32`, `gdi32`, `shell32`, `comctl32`, `advapi32`).
+
+To generate a portable release archive (ZIP + docs + `SHA256SUMS.txt`):
+```bat
+package.bat
+```
+
+---
+
+## Project Structure
+
+```text
+src/            C99 / Win32 source files (UI, LED control, monitor thread, WASAPI audio, config, i18n)
+res/            Icons, version info (.rc), and application manifest
+docs/           Portable release README templates (EN / TR)
+build.bat       MinGW-w64 32-bit build script
+package.bat     Portable release packager wrapper (calls package.ps1)
+```
+
+---
+
+## License
+
+Copyright (C) 2026 Ahmet Gökay ÖKTEM
+
+KeyGlow is free software released under the **GNU General Public License v3.0 (GPL-3.0)**. See the [LICENSE](LICENSE) file for details.
