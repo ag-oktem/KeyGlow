@@ -1,0 +1,71 @@
+========================================================================
+  KeyGlow v1.0.0 - Evrensel Klavye Arka Aydınlatma Kontrolcüsü
+========================================================================
+
+Geliştirici : Ahmet Gökay ÖKTEM
+Lisans      : GNU General Public License v3.0 (bkz. LICENSE.txt)
+Kaynak Kod  : https://github.com/ag-oktem/KeyGlow
+Uyumluluk   : Windows XP SP3 - Windows 11 (32-bit / 64-bit)
+Kurulum     : Gerektirmez (Taşınabilir / Portable)
+
+------------------------------------------------------------------------
+1. DONANIM UYUMLULUK TESTİ (5 SANİYE)
+------------------------------------------------------------------------
+KeyGlow, arka aydınlatması standart Scroll Lock hattına bağlı tüm
+klavyelerle (2010+ USB ve PS/2 sabit/gökkuşağı LED modeller dahil)
+uyumludur.
+
+Klavyenizin uyumlu olup olmadığını hızlıca doğrulamak için:
+  1) Win + R tuşlarına basın, "osk" yazıp Enter'a basın (Ekran Klavyesi).
+  2) "ScrLk" tuşuna tıklayın.
+  3) Klavye ışığınız açılıp kapanıyorsa KeyGlow %100 uyumludur.
+
+Not: Aydınlatması Scroll Lock hattından bağımsız çalışan (yalnızca kendi
+yazılımı veya Fn kısayoluyla yönetilen) adreslenebilir RGB klavyeler
+desteklenmez.
+
+------------------------------------------------------------------------
+2. KULLANIM VE ÖZELLİKLER
+------------------------------------------------------------------------
+KeyGlow.exe dosyasını istediğiniz klasöre çıkarıp çift tıklamanız
+yeterlidir. Ayarlar aynı klasörde "settings.ini" dosyasına kaydedilir
+(klasör salt okunursa otomatik "%APPDATA%\KeyGlow" kullanılır).
+
+* Basit Mod:
+  - Manuel Aç/Kapat ve ters düşen ışıklar için Senkron düğmesi
+  - Akıllı Uyku (15 sn - 10 dk arası otomatik kapatma)
+  - Saat aralığı filtresi (gece yarısını aşan aralıkları destekler)
+  - Windows ile gizli başlangıç ve sistem tepsisi (orta tık: Aç/Kapat)
+  - Canlı TR / EN dil geçişi
+
+* Gelişmiş Mod (yalnızca "Gelişmiş >>" açıkken aktiftir):
+  - Koruma: İstisna uygulamalarda duraklatma (Excel, Hesap Makinesi vb.),
+    tam ekranda ışığı kapatma (Manuel hariç), yalnızca klavyeyle uyanma
+  - Efektler: WASAPI Ses Ritmi (Windows Vista ve üstü), normal/ters
+    Tuş Tepkisi ve Özel Patern üreteci
+  - Sistem ve Test: CPU yük ikazı, Odak Sayacı, 3 darbeli Donanım Testi
+    ve Varsayılana Sıfırlama
+
+------------------------------------------------------------------------
+3. DOĞRULAMA (SHA-256 VE VIRUSTOTAL)
+------------------------------------------------------------------------
+Dosya        : KeyGlow.exe ({{SIZE_BYTES}} bayt)
+Derleme Tar. : {{DATE}}
+SHA-256      : {{SHA256}}
+VirusTotal   : {{VT_SCORE}}
+Rapor Linki  : {{VT_URL}}
+
+İndirdiğiniz dosyanın orijinal olduğunu doğrulamak için Komut İstemi'nde
+(CMD) KeyGlow.exe'nin bulunduğu klasörde şu komutu çalıştırın:
+
+  certutil -hashfile KeyGlow.exe SHA256
+
+Çıkan 64 karakterlik kod yukarıdaki SHA-256 değeri ve SHA256SUMS.txt
+içindeki değerle birebir eşleşmelidir.
+
+SmartScreen Notu: KeyGlow ücretli kod imzalama sertifikası içermeyen
+açık kaynaklı bir yazılımdır; bu nedenle ilk açılışta Windows SmartScreen
+uyarısı çıkabilir. Yukarıdaki SHA-256 doğrulamasını yaptıktan sonra
+"Ek bilgi -> Yine de çalıştır" seçeneğini kullanabilir veya yazılımı
+doğrudan https://github.com/ag-oktem/KeyGlow üzerinden kaynak koddan
+kendiniz derleyebilirsiniz.

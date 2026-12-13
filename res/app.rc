@@ -1,0 +1,40 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+#ifndef RT_MANIFEST
+#define RT_MANIFEST 24
+#endif
+
+IDI_APP_ON   ICON        "keyglow_on.ico"
+IDI_APP_OFF  ICON        "keyglow_off.ico"
+IDR_MANIFEST RT_MANIFEST "KeyGlow.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Ahmet Gökay ÖKTEM\0"
+            VALUE "FileDescription",  "Universal Keyboard Backlight Controller\0"
+            VALUE "FileVersion",      "1.0.0.0\0"
+            VALUE "InternalName",     "KeyGlow\0"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 Ahmet Gökay ÖKTEM\0"
+            VALUE "OriginalFilename", "KeyGlow.exe\0"
+            VALUE "ProductName",      "KeyGlow\0"
+            VALUE "ProductVersion",   "1.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
